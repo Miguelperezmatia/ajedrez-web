@@ -1,0 +1,50 @@
+/* Variables globales */
+
+:root
+{
+    /* Colores */
+
+    --color-negro: #1A1A1A;             /* Texto, fondos oscuros y casillas negras                        */
+    --color-blanco: #F7F7F2;            /* Fondo de la página, texto sobre fondo oscuro y casillas claras */
+    --color-gris: #6B6B6B;              /* Textos secundarios y bordes                                    */
+    --color-destacado: #9B1C1C;         /* Botones, enlaces, el foco de los inputs y detalles             */
+    --color-destacado-oscuro: #7A1515;  /* :hover y el :active del botón y de los enlaces                 */
+
+    /* Tipografía */
+
+    --fuente-titulos: Georgia, 'Times New Roman', serif;                       /* títulos */
+    --fuente-texto: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;  /* textos  */
+
+    /* Tamaños */
+
+    --texto-pequeno: 0.875rem;  /* figcaption y footer            */
+    --texto-normal: 1rem;       /* párrafos y texto general       */
+    --texto-mediano: 1.25rem;   /* h3                             */
+    --texto-grande: 1.5rem;     /* h2 en móvil                    */
+    --texto-muy-grande: 2rem;   /* h1 en móvil y h2 en escritorio */
+    --texto-enorme: 2.5rem;     /* h1 en escritorio               */
+
+    /* Interlineados */
+
+    --interlineado-texto: 1.6;    /* párrafos y texto general */
+    --interlineado-titulos: 1.2;  /* h1, h2 y h3              */
+
+    /* Espaciados */
+
+    --espacio-pequeno: 0.5rem;   /* separaciones mínimas: iconos, etiquetas  */
+    --espacio-normal: 1rem;      /* relleno y márgenes habituales            */
+    --espacio-mediano: 1.5rem;   /* separación entre elementos de un bloque  */
+    --espacio-grande: 2rem;      /* relleno de tarjetas y formulario         */
+    --espacio-muy-grande: 3rem;  /* separación entre bloques grandes         */
+    --espacio-enorme: 4rem;      /* separación entre secciones               */
+
+    /* Bordes */
+
+    --borde-redondeo-pequeno: 4px;  /* botones e inputs */
+    --borde-redondeo-mediano: 8px;  /* tarjetas         */
+
+    /* Contenedor */
+
+    --ancho-maximo: 70rem;  /* ancho máximo del contenido */
+}
+
