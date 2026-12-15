@@ -1,5 +1,7 @@
 /* Variables globales */
 
+/* preguntar a Don Juan si tenemos que diseñar la página teniendo en cuenta que todo funcione bien en móviles también */
+
 :root
 {
     /* Colores */
@@ -48,3 +50,110 @@
     --ancho-maximo: 70rem;  /* ancho máximo del contenido */
 }
 
+/* Reset y base */
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  /* width incluya el padding y el borde */
+}
+
+html
+{
+    scroll-behavior: smooth;  /* al pulsar un enlace del menú, la página baja con desplazamiento suave */
+}
+
+body
+{
+    font-family: var(--fuente-texto);
+    line-height: var(--interlineado-texto);  /* interlineado, espacio vertical que ocupa cada línea */
+    color: var(--color-negro);
+    background-color: var(--color-blanco);
+}
+
+/* Layout */
+
+.contenedor
+{
+    max-width: var(--ancho-maximo);         /* limita el ancho */
+    margin-inline: auto;                    /* centra el contenedor repartiendo el espacio sobrante a izquierda y derecha */
+    padding-inline: var(--espacio-normal);  /* deja 1rem de relleno a izquierda y derecha, en el móvil el contenido no toca el borde de la pantalla */
+}
+
+/* Componentes */
+
+.logo
+{
+    font-family: var(--fuente-titulos);
+    font-size: var(--texto-grande);
+    font-weight: bold;
+    color: var(--color-blanco);
+    text-decoration: none;
+}
+
+.menu
+{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--espacio-normal);
+
+    list-style: none;
+}
+
+.menu-enlace
+{
+    display: inline-block;  /* los enlaces siguen en línea, pero se comportan como una caja respetando el padding vertical */
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: var(--espacio-pequeno);
+
+    border-radius: var(--borde-redondeo-pequeno);
+    transition: background-color 0.2s;  /* el color del background cambia a lo largo de 0.2s, se pone aquí y no
+                                           en el hover para que se aplique al pasar y quitar el ratón */
+}
+
+.menu-enlace:hover, .menu-enlace:focus-visible  /* se aplica cuando el usuario necesita ver el foco, cuando llega con el teclado.
+                                                   Con el ratón no se activa */
+{
+    background-color: var(--color-destacado);
+}
+
+/* Secciones */
+
+.cabecera
+{
+    background-color: var(--color-negro);
+    border-bottom: 3px solid var(--color-destacado);
+    padding-block: var(--espacio-normal);  /* deja 1rem de relleno arriba y abajo */
+}
+
+.cabecera-contenido
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-pequeno);
+}
+
+/* Media queries: estos estilos solo se aplican en pantallas grandes (min-width: 40em) */
+
+@media (min-width: 40em)
+{
+    .cabecera
+    {
+        position: sticky;  /* el header se comporta como un elemento normal hasta que, al hacer scroll, llega a la posición que le indiques */
+        top: 0;            /* indica dónde debe quedarse pegado */
+        z-index: 10;       /* con sticky al hacer scroll, el header se queda quieto arriba y las secciones pasan por debajo (se solapan).
+                              En este momento hay que decidir qué pintar.
+                              Entre dos elementos con position, gana el que aparece más tarde en el HTML, por ello con z-index: 10 se pone 
+                              siempre encima de los que tengan menos de 10 */
+    }
+
+    .cabecera-contenido
+    {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
