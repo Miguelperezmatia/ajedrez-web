@@ -10,7 +10,7 @@
     --color-blanco: #F7F7F2;            /* Fondo de la página, texto sobre fondo oscuro y casillas claras */
     --color-gris: #6B6B6B;              /* Textos secundarios y bordes                                    */
     --color-destacado: #9B1C1C;         /* Botones, enlaces, el foco de los inputs y detalles             */
-    --color-destacado-oscuro: #7A1515;  /* :hover y el :active del botón y de los enlaces                 */
+    --color-destacado-oscuro: #7A1515;  /* :hover del botón                                               */
 
     /* Tipografía */
 
@@ -72,6 +72,19 @@ body
     background-color: var(--color-blanco);
 }
 
+/* Tipografía */
+
+h1, h2, h3
+{
+    font-family: var(--fuente-titulos);
+    line-height: var(--interlineado-titulos);
+}
+
+h1
+{
+    font-size: var(--texto-muy-grande);
+}
+
 /* Layout */
 
 .contenedor
@@ -120,6 +133,22 @@ body
     background-color: var(--color-destacado);
 }
 
+.boton
+{
+    background-color: var(--color-destacado);
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: var(--espacio-normal) var(--espacio-grande);  /* primer valor: arriba y abajo, segundo valor: izquierda y derecha */
+    border-radius: var(--borde-redondeo-pequeno);
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.boton:hover, .boton:focus-visible
+{
+    background-color: var(--color-destacado-oscuro);
+}
+
 /* Secciones */
 
 .cabecera
@@ -137,10 +166,29 @@ body
     gap: var(--espacio-pequeno);
 }
 
+.portada
+{
+    padding-block: var(--espacio-enorme);
+    text-align: center;
+}
+
+.portada-contenido
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-mediano);
+}
+
 /* Media queries: estos estilos solo se aplican en pantallas grandes (min-width: 40em) */
 
 @media (min-width: 40em)
 {
+    h1
+    {
+        font-size: var(--texto-enorme);
+    }
+
     .cabecera
     {
         position: sticky;  /* el header se comporta como un elemento normal hasta que, al hacer scroll, llega a la posición que le indiques */
@@ -156,4 +204,5 @@ body
         flex-direction: row;
         justify-content: space-between;
     }
+
 }
