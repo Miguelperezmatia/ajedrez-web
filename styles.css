@@ -120,6 +120,11 @@ h2
     padding-inline: var(--espacio-normal);  /* deja 1rem de relleno a izquierda y derecha, en el móvil el contenido no toca el borde de la pantalla */
 }
 
+section
+{
+    padding-block: var(--espacio-enorme);
+}
+
 /* Componentes */
 
 .logo
@@ -194,7 +199,6 @@ h2
 
 .portada
 {
-    padding-block: var(--espacio-enorme);
     text-align: center;
 }
 
@@ -206,10 +210,6 @@ h2
     gap: var(--espacio-mediano);
 }
 
-.historia
-{
-    padding-block: var(--espacio-enorme);
-}
 
 .historia-texto
 {
