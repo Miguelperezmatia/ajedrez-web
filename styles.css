@@ -26,6 +26,7 @@
     --texto-muy-grande: 2rem;   /* h1 en móvil y h2 en escritorio */
     --texto-enorme: 2.5rem;     /* h1 en escritorio               */
 
+
     /* Interlineados */
 
     --interlineado-texto: 1.6;    /* párrafos y texto general */
@@ -39,6 +40,10 @@
     --espacio-grande: 2rem;      /* relleno de tarjetas y formulario         */
     --espacio-muy-grande: 3rem;  /* separación entre bloques grandes         */
     --espacio-enorme: 4rem;      /* separación entre secciones               */
+
+    /* Alturas */
+
+    --altura-cabecera: 5rem;  /* altura aprox. del header sticky, para scroll-margin-top */
 
     /* Bordes */
 
@@ -72,6 +77,22 @@ body
     background-color: var(--color-blanco);
 }
 
+/* Imágenes */
+
+img
+{
+    display: block; /* quita la rendija (espacio) de debajo de la imagen, su tamaño depende de la fuente y del tamaño de letra */
+    max-width: 100%;
+    height: auto;  /* calcula el alto según el ancho */
+}
+
+figcaption
+{
+    font-size: var(--texto-pequeno);
+    color: var(--color-gris);
+    margin-top: var(--espacio-pequeno); /* espacio controlado, no accidental */
+}
+
 /* Tipografía */
 
 h1, h2, h3
@@ -83,6 +104,11 @@ h1, h2, h3
 h1
 {
     font-size: var(--texto-muy-grande);
+}
+
+h2
+{
+    font-size: var(--texto-grande);
 }
 
 /* Layout */
@@ -180,13 +206,35 @@ h1
     gap: var(--espacio-mediano);
 }
 
-/* Media queries: estos estilos solo se aplican en pantallas grandes (min-width: 40em) */
+.historia
+{
+    padding-block: var(--espacio-enorme);
+}
+
+.historia-texto
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-normal);
+}
+
+/* Media queries: estos estilos solo se aplican en pantallas grandes como tablets (min-width: 40em) */
 
 @media (min-width: 40em)
 {
     h1
     {
         font-size: var(--texto-enorme);
+    }
+
+    h2
+    {
+        font-size: var(--texto-muy-grande);
+    }
+
+    section
+    {
+        scroll-margin-top: var(--altura-cabecera);  /* indica cuánto espacio dejar por encima de un elemento cuando el navegador hace scroll hasta él por un ancla */
     }
 
     .cabecera
@@ -203,6 +251,19 @@ h1
     {
         flex-direction: row;
         justify-content: space-between;
+    }
+}
+
+/* Media queries: estos estilos solo se aplican en pantallas de escritorio (min-width: 64em) */
+
+@media (min-width: 64em)
+{
+    .historia-contenido
+    {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--espacio-muy-grande);
+        align-items: center;
     }
 
 }

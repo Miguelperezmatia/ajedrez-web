@@ -23,7 +23,9 @@
 </head>
 <body>
     
-    <header class="cabecera">   <!--    Preguntar a Don Juan si va dentro de la etiqueta main   -->
+    <header class="cabecera">   <!--    Preguntar a Don Juan si va dentro de la etiqueta main   
+                                                             si puedo poner una carpeta img para asegurar que sieempre cargue,
+                                                             evitando copiar la direccion de la imagen de internet-->
 
         <div class="contenedor cabecera-contenido">
 
@@ -74,6 +76,35 @@
                 <a class="boton" href="#historia">Aprende a jugar</a>
             </div>
 
+        </section>
+
+        <section id="historia" class="historia">
+
+            <div class="contenedor historia-contenido">
+
+                <div class="historia-texto">
+                    <h2>Historia del ajedrez</h2>
+
+                    <p>
+                        Nace en la India hacia el siglo VI con el nombre de chaturanga.
+                        Pasa a Persia (shatranj) y los árabes lo extienden por el Mediterráneo.
+                    </p>
+
+                    <p>
+                        Llega a la península por al-Ándalus hacia el siglo X. En 1283 Alfonso X manda escribir el <cite>Libro de los juegos</cite>.
+                        A finales del siglo XV, en España e Italia, la dama pasa a ser la pieza más poderosa y aparece el ajedrez moderno.
+                    </p>
+                </div>
+
+                <!--
+                    width y height en el HTML le dan al navegador la proporción de la imagen antes de descargarla; 
+                    en el CSS, max-width: 100% fija el ancho y height: auto calcula el alto con esa proporción.
+                -->
+                <figure>
+                    <img src="img/Men_playing_chess.jpg" width="1152" height="672" alt="Dos jugadores medievales frente a un tablero de ajedrez">
+                    <figcaption>Partida de ajedrez en el <cite>Libro de los juegos</cite> de Alfonso X, hacia 1283. Dominio público, Wikimedia Commons.</figcaption>
+                </figure>
+            </div>
         </section>
         
     </main>
