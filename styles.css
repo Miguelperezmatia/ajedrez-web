@@ -111,6 +111,11 @@ h2
     font-size: var(--texto-grande);
 }
 
+h3
+{
+    font-size: var(--texto-mediano);
+}
+
 /* Layout */
 
 .contenedor
@@ -180,6 +185,24 @@ section
     background-color: var(--color-destacado-oscuro);
 }
 
+.tarjeta
+{
+    border: 1px solid var(--color-gris);
+    border-radius: var(--borde-redondeo-mediano);
+    padding: var(--espacio-grande);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-pequeno);
+}
+
+.tarjeta-valor
+{
+    font-weight: bold;
+    color: var(--color-destacado);
+    margin-top: auto; /*  empuja los puntos al fondo de la tarjeta  */
+}
+
 /* Secciones */
 
 .cabecera
@@ -218,6 +241,19 @@ section
     gap: var(--espacio-normal);
 }
 
+.piezas-contenido
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-mediano);
+}
+
+.piezas-cuadricula
+{
+    display: grid;  /* Como no hay grid-template-columns, sale una sola columna */
+    gap: var(--espacio-mediano);
+}
+
 /* Media queries: estos estilos solo se aplican en pantallas grandes como tablets (min-width: 40em) */
 
 @media (min-width: 40em)
@@ -252,6 +288,11 @@ section
         flex-direction: row;
         justify-content: space-between;
     }
+
+    .piezas-cuadricula
+    {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 /* Media queries: estos estilos solo se aplican en pantallas de escritorio (min-width: 64em) */
@@ -264,6 +305,11 @@ section
         grid-template-columns: 1fr 1fr;
         gap: var(--espacio-muy-grande);
         align-items: center;
+    }
+
+    .piezas-cuadricula
+    {
+        grid-template-columns: 1fr 1fr 1fr;
     }
 
 }
