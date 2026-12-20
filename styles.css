@@ -14,8 +14,8 @@
 
     /* Tipografía */
 
-    --fuente-titulos: Georgia, 'Times New Roman', serif;                       /* títulos */
-    --fuente-texto: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;  /* textos  */
+    --fuente-titulos: 'Montserrat', sans-serif;                       /* títulos */
+    --fuente-texto:  'Roboto', sans-serif;                            /* textos  */
 
     /* Tamaños */
 
