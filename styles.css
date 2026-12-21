@@ -196,7 +196,7 @@ section
     gap: var(--espacio-pequeno);
 }
 
-.tarjeta-valor
+.tarjeta-dato
 {
     font-weight: bold;
     color: var(--color-destacado);
