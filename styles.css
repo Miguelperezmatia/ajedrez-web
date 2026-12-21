@@ -241,14 +241,14 @@ section
     gap: var(--espacio-normal);
 }
 
-.piezas-contenido, .tablero-contenido
+.piezas-contenido, .tablero-contenido, .aperturas-contenido
 {
     display: flex;
     flex-direction: column;
     gap: var(--espacio-mediano);
 }
 
-.piezas-cuadricula
+.piezas-cuadricula, .aperturas-cuadricula
 {
     display: grid;  /* Como no hay grid-template-columns, sale una sola columna */
     gap: var(--espacio-mediano);
@@ -347,7 +347,7 @@ section
         align-items: center;
     }
 
-    .piezas-cuadricula
+    .piezas-cuadricula, .aperturas-cuadricula
     {
         grid-template-columns: 1fr 1fr 1fr;
     }
