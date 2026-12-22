@@ -246,7 +246,7 @@ section
     padding-block: var(--espacio-normal);  /* deja 1rem de relleno arriba y abajo */
 }
 
-.cabecera-contenido
+.cabecera-contenido, .pie-contenido
 {
     display: flex;
     flex-direction: column;
@@ -338,6 +338,14 @@ section
     align-self: flex-start;  /* cambia la alineación de un solo hijo, mide lo que ocupa su texto más el padding, y se alinea con el borde izquierdo de los campos */
 }
 
+.pie
+{
+    background-color: var(--color-negro);
+    color: var(--color-blanco);
+    font-size: var(--texto-pequeno);
+    padding-block: var(--espacio-grande);
+}
+
 /* Media queries: estos estilos solo se aplican en pantallas grandes como tablets (min-width: 40em) */
 
 @media (min-width: 40em)
@@ -367,7 +375,7 @@ section
                               siempre encima de los que tengan menos de 10 */
     }
 
-    .cabecera-contenido
+    .cabecera-contenido, .pie-contenido
     {
         flex-direction: row;
         justify-content: space-between;
