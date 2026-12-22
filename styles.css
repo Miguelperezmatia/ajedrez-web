@@ -1,6 +1,11 @@
 /* Variables globales */
 
-/* preguntar a Don Juan si tenemos que diseñar la página teniendo en cuenta que todo funcione bien en móviles también */
+/*
+    Preguntas don juan:
+
+        si puedo poner una carpeta img para asegurar que sieempre cargue, evitando copiar la direccion de 
+        la imagen de internet
+*/
 
 :root
 {
@@ -93,6 +98,24 @@ figcaption
     margin-top: var(--espacio-pequeno); /* espacio controlado, no accidental */
 }
 
+input, select, textarea
+{
+    font: inherit;  /* Usa la letra y el tamaño de la página, por defecto el navegador pone una propia */
+    padding: var(--espacio-pequeno);
+    border: 1px solid var(--color-gris);
+    border-radius: var(--borde-redondeo-pequeno);
+}
+
+input:focus-visible, select:focus-visible, textarea:focus-visible
+{
+    outline: 2px solid var(--color-destacado);  /* se dibuja por fuera y no ocupa espacio */
+}
+
+textarea
+{
+    resize: vertical;  /* solo deja estirar el textarea en vertical */
+}
+
 /* Tipografía */
 
 h1, h2, h3
@@ -171,13 +194,17 @@ section
 
 .boton
 {
+    font: inherit;
+    font-weight: bold; /* font incluye grosor, por ello ponemos esta regla después (más abajo) para que se aplique */
     background-color: var(--color-destacado);
     color: var(--color-blanco);
     text-decoration: none;
     padding: var(--espacio-normal) var(--espacio-grande);  /* primer valor: arriba y abajo, segundo valor: izquierda y derecha */
+    border: none;  /* quitamos el borde por defecto que pone el navegador */
     border-radius: var(--borde-redondeo-pequeno);
-    font-weight: bold;
     transition: background-color 0.2s;
+    cursor: pointer;
+
 }
 
 .boton:hover, .boton:focus-visible
@@ -201,6 +228,13 @@ section
     font-weight: bold;
     color: var(--color-destacado);
     margin-top: auto; /*  empuja los puntos al fondo de la tarjeta  */
+}
+
+.campo
+{
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-pequeno);
 }
 
 /* Secciones */
@@ -241,7 +275,7 @@ section
     gap: var(--espacio-normal);
 }
 
-.piezas-contenido, .tablero-contenido, .aperturas-contenido
+.piezas-contenido, .tablero-contenido, .aperturas-contenido, .contacto-contenido, .formulario
 {
     display: flex;
     flex-direction: column;
@@ -270,7 +304,6 @@ section
     aspect-ratio: 1; /* el ancho lo da la columna (1fr) y el navegador calcula el alto cumpliéndose ancho = alto */
 }
 
-
 /*
     tablero:    
     
@@ -280,7 +313,6 @@ section
             columnas pares en filas impares:    k = 2, 4, 6, 8
             columnas impares en filas pares:    k = 9, 11, 13, 15
 */
-
 
 .tablero div:nth-child(16n + 2),
 .tablero div:nth-child(16n + 4),
@@ -292,6 +324,18 @@ section
 .tablero div:nth-child(16n + 15)
 {
     background-color: var(--color-negro);
+}
+
+.formulario
+{
+    max-width: 32rem;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.formulario .boton
+{
+    align-self: flex-start;  /* cambia la alineación de un solo hijo, mide lo que ocupa su texto más el padding, y se alinea con el borde izquierdo de los campos */
 }
 
 /* Media queries: estos estilos solo se aplican en pantallas grandes como tablets (min-width: 40em) */

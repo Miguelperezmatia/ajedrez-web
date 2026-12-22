@@ -308,6 +308,70 @@
 
         </section>
 
+        <section id="contacto">
+
+            <div class="contenedor contacto-contenido">
+
+                <h2>Contacto</h2>
+                <p>
+                    ¿Quieres unirte al club o tienes alguna duda sobre las piezas, el tablero o las aperturas? Rellena el formulario y cuéntanos cuál
+                    es tu nivel, para saber por dónde empezar. No hace falta tener experiencia previa, solo ganas de aprender.
+                </p>
+
+                <!--
+                    autocomplete
+
+                        le dice al navegador qué dato personal va en ese campo, para que ofrezca el que ya tiene guardado
+                        con autocomplete="email", al pulsar el campo te sugiere tu correo y lo rellenas con un clic
+                -->
+                <form class="formulario" action="#contacto">
+
+                    <div class="campo">
+
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" type="text" name="nombre" autocomplete="given-name" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="apellidos">Apellidos</label>
+                        <input id="apellidos" type="text" name="apellidos" autocomplete="family-name" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" autocomplete="email" required>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="nivel">Nivel</label>
+                        <select id="nivel" name="nivel" required>
+                            <option value="">Elige tu nivel</option>
+                            <option value="principiante">Principiante</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+
+                    </div>
+
+                    <div class="campo">
+
+                        <label for="comentarios">Comentarios</label>
+                        <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+
+                    </div>
+
+                    <button class="boton" type="submit">Enviar</button>
+
+                </form>
+            </div>
+        </section>
+
         
     </main>
     
