@@ -11,9 +11,9 @@
 {
     /* Colores */
 
-    --color-negro: #1A1A1A;             /* Texto, fondos oscuros y casillas negras                        */
+    --color-negro: #1A1A1A;             /* Texto, fondos oscuros                                          */
     --color-blanco: #F7F7F2;            /* Fondo de la página, texto sobre fondo oscuro y casillas claras */
-    --color-gris: #6B6B6B;              /* Textos secundarios y bordes                                    */
+    --color-gris: #6B6B6B;              /* Textos secundarios, bordes y casillas negras                   */
     --color-destacado: #9B1C1C;         /* Botones, enlaces, el foco de los inputs y detalles             */
     --color-destacado-oscuro: #7A1515;  /* :hover del botón                                               */
 
@@ -301,7 +301,11 @@ section
 
 .tablero div
 {
+    display: grid;
+    place-items: center;
     aspect-ratio: 1; /* el ancho lo da la columna (1fr) y el navegador calcula el alto cumpliéndose ancho = alto */
+    line-height: 1;
+    font-size: var(--texto-grande);
 }
 
 /*
@@ -323,7 +327,7 @@ section
 .tablero div:nth-child(16n + 13),
 .tablero div:nth-child(16n + 15)
 {
-    background-color: var(--color-negro);
+    background-color: var(--color-gris);
 }
 
 .formulario
@@ -384,6 +388,11 @@ section
     .piezas-cuadricula
     {
         grid-template-columns: 1fr 1fr;
+    }
+
+    .tablero div
+    {
+        font-size: var(--texto-enorme);
     }
 }
 
