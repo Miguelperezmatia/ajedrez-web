@@ -232,6 +232,18 @@ section
     background-color: var(--color-negro);
 }
 
+.saltar-contenido
+{
+    position: absolute; /* permite colocarlo en cualquier sitio porque sale del flujo, es decir, deja de ocupar hueco y no empuja a los demás */
+    top: -100%;  /* se hace para que no se vea: podría ser otro valor, pero así siempre sobra, sin tener que calcular nada */
+    z-index: 20; /* el botón y el header ocupan el mismo sitio cuando recibe el foco. z-index decide cuál queda delante (el num más grande): header tiene 10 */
+}
+
+.saltar-contenido:focus-visible
+{
+    top: 0;
+}
+
 .tarjeta
 {
     border: 1px solid var(--color-gris);
