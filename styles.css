@@ -248,7 +248,7 @@ section
 {
     border-color: var(--color-destacado);
     transform: translateY(-4px);
-    box-shadow: 0 0 0 1px var(--color-destacado);  /* uso box-shadow en vez de border-width porque la sombra no afecta al layout */
+    box-shadow: 0 0 0 2px var(--color-destacado);  /* uso box-shadow en vez de border-width porque la sombra no afecta al layout */
 }
 
 .tarjeta-dato
