@@ -390,6 +390,18 @@ section
                               siempre encima de los que tengan menos de 10 */
     }
 
+    .portada
+    {
+        min-height: calc(100vh - var(--altura-cabecera));
+        display: flex;
+        align-items: center;
+    }
+
+    .portada-contenido
+    {
+        gap: var(--espacio-enorme);
+    }
+
     .cabecera-contenido, .pie-contenido
     {
         flex-direction: row;
