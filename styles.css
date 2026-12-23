@@ -381,7 +381,6 @@ section
 .tablero
 {
     border: 3px solid var(--color-negro);
-    min-width: 0;  /* Un hijo de grid no encoge por debajo del tamaño mínimo de su contenido, y el aspect-ratio de las casillas agranda ese mínimo */
 }
 
 .tablero div
