@@ -338,14 +338,14 @@ section:nth-child(even)
     gap: var(--espacio-normal);
 }
 
-.piezas-contenido, .tablero-contenido, .aperturas-contenido, .contacto-contenido, .reglas-contenido, .formulario
+.seccion-contenido, .formulario
 {
     display: flex;
     flex-direction: column;
     gap: var(--espacio-mediano);
 }
 
-.piezas-cuadricula, .aperturas-cuadricula, .reglas-cuadricula
+.cuadricula
 {
     display: grid;  /* Como no hay grid-template-columns, sale una sola columna */
     gap: var(--espacio-mediano);
@@ -507,7 +507,7 @@ section:nth-child(even)
         align-items: center;
     }
 
-    .piezas-cuadricula, .aperturas-cuadricula, .reglas-cuadricula
+    .cuadricula
     {
         grid-template-columns: 1fr 1fr 1fr;
     }
