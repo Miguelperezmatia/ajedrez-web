@@ -25,7 +25,6 @@
     /* Tamaños */
 
     --texto-pequeno: 0.875rem;  /* figcaption y footer            */
-    --texto-normal: 1rem;       /* párrafos y texto general       */
     --texto-mediano: 1.25rem;   /* h3                             */
     --texto-grande: 1.5rem;     /* h2 en móvil                    */
     --texto-muy-grande: 2rem;   /* h1 en móvil y h2 en escritorio */
@@ -304,15 +303,18 @@ section
     gap: var(--espacio-mediano);
 }
 
+.tablero, .formulario
+{
+    width: 100%; /* con margin auto el hijo de un flex deja de estirarse; con divs vacíos mediría 0 */
+    max-width: 32rem;
+    margin-inline: auto;
+}
+
 .tablero
 {
     display: grid;
     grid-template-columns: repeat(8, 1fr); /* 8 columnas iguales */
     border: 3px solid var(--color-negro);
-
-    width: 100%; /* con margin auto el hijo de un flex deja de estirarse; con divs vacíos mediría 0 */
-    max-width: 32rem;
-    margin-inline: auto;
 }
 
 .tablero div
@@ -344,13 +346,6 @@ section
 .tablero div:nth-child(16n + 15)
 {
     background-color: var(--color-gris);
-}
-
-.formulario
-{
-    max-width: 32rem;
-    width: 100%;
-    margin-inline: auto;
 }
 
 .formulario .boton
