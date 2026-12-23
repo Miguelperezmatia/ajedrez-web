@@ -342,7 +342,7 @@ section
 
 .tablero-marco, .formulario
 {
-    width: 100%; /* con margin auto el hijo de un flex deja de estirarse; con divs vacíos mediría 0 */
+    width: 100%; /* con margin auto, el hijo de un flex deja de estirarse y mediría solo lo que ocupa su contenido */
     max-width: 32rem;
     margin-inline: auto;
 }
@@ -388,7 +388,7 @@ section
     display: grid;
     place-items: center;
     aspect-ratio: 1; /* el ancho lo da la columna (1fr) y el navegador calcula el alto cumpliéndose ancho = alto */
-    line-height: 1;
+    line-height: 1;  /* fija el alto de la línea de texto que se corresponde con cada pieza, no con el div */
     font-size: var(--texto-grande);
 }
 
