@@ -21,6 +21,7 @@
 
     --fuente-titulos: 'Montserrat', sans-serif;                       /* títulos */
     --fuente-texto:  'Roboto', sans-serif;                            /* textos  */
+    --fuente-monoespaciada: 'Courier New', monospace;                 /* jugadas */
 
     /* Tamaños */
 
@@ -139,6 +140,11 @@ h2
 h3
 {
     font-size: var(--texto-mediano);
+}
+
+code
+{
+    font-family: var(--fuente-monoespaciada);
 }
 
 /* Layout */
