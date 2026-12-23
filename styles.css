@@ -234,10 +234,18 @@ section
     border: 1px solid var(--color-gris);
     border-radius: var(--borde-redondeo-mediano);
     padding: var(--espacio-grande);
+    transition: border-color 0.5s, transform 0.5s, box-shadow 0.5s;
 
     display: flex;
     flex-direction: column;
     gap: var(--espacio-pequeno);
+}
+
+.tarjeta:hover
+{
+    border-color: var(--color-destacado);
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 1px var(--color-destacado);  /* uso box-shadow en vez de border-width porque la sombra no afecta al layout */
 }
 
 .tarjeta-dato
