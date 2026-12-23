@@ -16,6 +16,7 @@
     --color-gris: #6B6B6B;              /* Textos secundarios, bordes y casillas negras                   */
     --color-destacado: #9B1C1C;         /* Botones, enlaces, el foco de los inputs y detalles             */
     --color-destacado-oscuro: #7A1515;  /* :hover del botón y :active del menú                            */
+    --color-fondo-alterno: #DEDED6;     /* Secciones alternas */
 
     /* Tipografía */
 
@@ -97,7 +98,6 @@ img
 figcaption
 {
     font-size: var(--texto-pequeno);
-    color: var(--color-gris);
     margin-top: var(--espacio-pequeno); /* espacio controlado, no accidental */
 }
 
@@ -159,6 +159,11 @@ code
 section
 {
     padding-block: var(--espacio-enorme);
+}
+
+section:nth-child(even)
+{
+    background-color: var(--color-fondo-alterno);
 }
 
 /* Componentes */
@@ -252,6 +257,7 @@ section
 
 .tarjeta
 {
+    background-color: var(--color-blanco);
     border: 1px solid var(--color-gris);
     border-radius: var(--borde-redondeo-mediano);
     padding: var(--espacio-grande);
