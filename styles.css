@@ -295,6 +295,23 @@ section:nth-child(even)
     gap: var(--espacio-pequeno);
 }
 
+.aviso
+{
+    display: none;  /* se oculta y no ocupa espacio */
+    padding: var(--espacio-normal);
+    border: 2px solid var(--color-destacado);
+    border-radius: var(--borde-redondeo-pequeno);
+}
+
+/*
+    :target     selecciona el elemento cuyo id coincide con el final de la URL.
+                si la URL acaba en #enviado se activa el elemento con id="enviado"
+*/
+.aviso:target
+{
+    display: block; /* se muestra */
+}
+
 /* Secciones */
 
 .cabecera
@@ -452,7 +469,10 @@ section:nth-child(even)
         font-size: var(--texto-muy-grande);
     }
 
-    section
+    /* poner aqui .aviso resuelve el siguiente problema: 
+        El mensaje aparece, pero queda detrás del header y tienes que subir un poco con la rueda para verlo
+    */
+    section, .aviso
     {
         scroll-margin-top: var(--altura-cabecera);  /* indica cuánto espacio dejar por encima de un elemento cuando el navegador hace scroll hasta él por un ancla */
     }
