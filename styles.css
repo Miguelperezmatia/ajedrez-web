@@ -206,6 +206,8 @@ section
 {
     font: inherit;
     font-weight: bold; /* font incluye grosor, por ello ponemos esta regla después (más abajo) para que se aplique */
+    text-transform: uppercase;
+    letter-spacing: 1px;
     background-color: var(--color-destacado);
     color: var(--color-blanco);
     text-decoration: none;
