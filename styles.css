@@ -319,6 +319,11 @@ section
     gap: var(--espacio-mediano);
 }
 
+.historia-contenido
+{
+    display: grid;
+    gap: var(--espacio-mediano);
+}
 
 .historia-texto
 {
@@ -491,7 +496,6 @@ section
 {
     .historia-contenido
     {
-        display: grid;
         grid-template-columns: 1fr 1fr;
         gap: var(--espacio-muy-grande);
         align-items: center;
