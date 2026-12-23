@@ -263,6 +263,12 @@ section
     box-shadow: 0 0 0 2px var(--color-destacado);  /* uso box-shadow en vez de border-width porque la sombra no afecta al layout */
 }
 
+.tarjeta-simbolo
+{
+    font-size: var(--texto-muy-grande);
+    line-height: 1;
+}
+
 .tarjeta-dato
 {
     font-weight: bold;

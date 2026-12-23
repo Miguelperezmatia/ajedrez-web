@@ -123,6 +123,8 @@
 
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♟&#xFE0E;</span> <!-- &#xFE0E;:   es un carácter invisible que pide mostrar el símbolo anterior como texto. 
+                                                                                    Si lo quitas, en algunos dispositivos sale como emoji (solo el peón tiene emoji) y el CSS no podría cambiarlo -->
                         <h3>Peón</h3>
                         <p>Se mueve 1 casilla hacia delante (2 en su primer movimiento). Captura en diagonal</p>
                         <p class="tarjeta-dato">1 punto</p>
@@ -131,6 +133,7 @@
                     
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♞</span>
                         <h3>Caballo</h3>
                         <p>Se mueve en "L": 2 casillas en una dirección y 1 en perpendicular. Puede saltar piezas</p>
                         <p class="tarjeta-dato">3 puntos</p>
@@ -139,6 +142,7 @@
 
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♝</span>
                         <h3>Alfil</h3>
                         <p>Se desplaza las casillas que quiera en diagonal</p>
                         <p class="tarjeta-dato">3 puntos</p>
@@ -147,6 +151,7 @@
 
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♜</span>
                         <h3>Torre</h3>
                         <p>Se desplaza las casillas que quiera en horizontal o vertical</p>
                         <p class="tarjeta-dato">5 puntos</p>
@@ -155,6 +160,7 @@
 
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♛</span>
                         <h3>Dama</h3>
                         <p>Se desplaza las casillas que quiera en línea recta o diagonal</p>
                         <p class="tarjeta-dato">9 puntos</p>
@@ -163,9 +169,10 @@
 
                     <article class="tarjeta">
 
+                        <span aria-hidden="true" class="tarjeta-simbolo">♚</span>
                         <h3>Rey</h3>
-                        <p>Se mueve 1 casilla en cualquier dirección</p>
-                        <p class="tarjeta-dato">No tiene valor (si te dan jaque mate, pierdes la partida)</p>
+                        <p>Se mueve 1 casilla en cualquier dirección. Si le dan jaque mate, pierdes la partida</p>
+                        <p class="tarjeta-dato">Sin valor</p>
 
                     </article>
 
