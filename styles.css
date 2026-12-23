@@ -340,18 +340,48 @@ section
     gap: var(--espacio-mediano);
 }
 
-.tablero, .formulario
+.tablero-marco, .formulario
 {
     width: 100%; /* con margin auto el hijo de un flex deja de estirarse; con divs vacíos mediría 0 */
     max-width: 32rem;
     margin-inline: auto;
 }
 
-.tablero
+.tablero-marco
+{
+    display: grid;
+    grid-template-columns: auto 1fr;  /* hace dos columnas. auto ocupa lo que midan los números y 1fr da el resto al tablero */
+    gap: var(--espacio-pequeno);
+}
+
+.tablero, .tablero-letras
 {
     display: grid;
     grid-template-columns: repeat(8, 1fr); /* 8 columnas iguales */
+}
+
+.tablero-numeros, .tablero-letras
+{
+    font-size: var(--texto-pequeno);
+    color: var(--color-gris);
+}
+
+.tablero-numeros
+{
+    display: grid;
+    align-items: center;
+}
+
+.tablero-letras
+{
+    grid-column: 2;  /* dice en qué columna se coloca el elemento */
+    justify-items: center;  /* Centra cada letra en el ancho de su columna */
+}
+
+.tablero
+{
     border: 3px solid var(--color-negro);
+    min-width: 0;  /* Un hijo de grid no encoge por debajo del tamaño mínimo de su contenido, y el aspect-ratio de las casillas agranda ese mínimo */
 }
 
 .tablero div
