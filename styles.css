@@ -15,7 +15,7 @@
     --color-blanco: #F7F7F2;            /* Fondo de la página, texto sobre fondo oscuro y casillas claras */
     --color-gris: #6B6B6B;              /* Textos secundarios, bordes y casillas negras                   */
     --color-destacado: #9B1C1C;         /* Botones, enlaces, el foco de los inputs y detalles             */
-    --color-destacado-oscuro: #7A1515;  /* :hover del botón                                               */
+    --color-destacado-oscuro: #7A1515;  /* :hover del botón y :active del menú                            */
 
     /* Tipografía */
 
@@ -164,6 +164,11 @@ section
     text-decoration: none;
 }
 
+.logo:hover, .logo:focus-visible  /* anula el none de .logo. Gana porque clase más pseudoclase pesa más que una clase sola */
+{
+    text-decoration: underline;
+}
+
 .menu
 {
     display: flex;
@@ -192,6 +197,12 @@ section
     background-color: var(--color-destacado);
 }
 
+
+.menu-enlace:active
+{
+    background-color: var(--color-destacado-oscuro); /* :hover y :active pesan lo mismo y se cumplen a la vez al pulsar con el ratón, así que gana la última regla */
+}
+
 .boton
 {
     font: inherit;
@@ -210,6 +221,11 @@ section
 .boton:hover, .boton:focus-visible
 {
     background-color: var(--color-destacado-oscuro);
+}
+
+.boton:active
+{
+    background-color: var(--color-negro);
 }
 
 .tarjeta
