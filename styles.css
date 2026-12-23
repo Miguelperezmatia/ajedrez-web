@@ -54,6 +54,9 @@
     --borde-redondeo-pequeno: 4px;  /* botones e inputs */
     --borde-redondeo-mediano: 8px;  /* tarjetas         */
 
+    /* Transiciones */
+    --duracion-transicion: 0.5s;
+
     /* Contenedor */
 
     --ancho-maximo: 70rem;  /* ancho máximo del contenido */
@@ -186,8 +189,8 @@ section
     padding: var(--espacio-pequeno);
 
     border-radius: var(--borde-redondeo-pequeno);
-    transition: background-color 0.2s;  /* el color del background cambia a lo largo de 0.2s, se pone aquí y no
-                                           en el hover para que se aplique al pasar y quitar el ratón */
+    transition: background-color var(--duracion-transicion);  /* el color del background cambia a lo largo de 0.5s, se pone aquí y no
+                                                                 en el hover para que se aplique al pasar y quitar el ratón */
 }
 
 .menu-enlace:hover, .menu-enlace:focus-visible  /* se aplica cuando el usuario necesita ver el foco, cuando llega con el teclado.
@@ -214,7 +217,7 @@ section
     padding: var(--espacio-normal) var(--espacio-grande);  /* primer valor: arriba y abajo, segundo valor: izquierda y derecha */
     border: none;  /* quitamos el borde por defecto que pone el navegador */
     border-radius: var(--borde-redondeo-pequeno);
-    transition: background-color 0.2s;
+    transition: background-color var(--duracion-transicion);
     cursor: pointer;
 
 }
@@ -234,7 +237,7 @@ section
     border: 1px solid var(--color-gris);
     border-radius: var(--borde-redondeo-mediano);
     padding: var(--espacio-grande);
-    transition: border-color 0.5s, transform 0.5s, box-shadow 0.5s;
+    transition: border-color var(--duracion-transicion), transform var(--duracion-transicion), box-shadow var(--duracion-transicion);
 
     display: flex;
     flex-direction: column;
